@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>VOIDWAREZ – Tutorials</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Inter', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #111 0%, #000 65%);
+  color: #fff;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 70px 20px;
+}
+
+.title {
+  font-size: 38px;
+  letter-spacing: 6px;
+  text-shadow:
+    0 0 10px rgba(255,255,255,0.9),
+    0 0 30px rgba(255,255,255,0.4);
+}
+
+.subtitle {
+  margin-top: 10px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #aaa;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* CARD */
+.card {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.12);
+  border-radius: 16px;
+  padding: 26px;
+  margin-bottom: 30px;
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow:
+    0 0 20px rgba(255,255,255,0.25),
+    0 0 50px rgba(255,255,255,0.12);
+}
+
+.card h2 {
+  font-size: 18px;
+  margin-bottom: 6px;
+  text-shadow: 0 0 8px rgba(255,255,255,0.6);
+}
+
+.tag {
+  font-size: 11px;
+  color: #bbb;
+  letter-spacing: 1px;
+}
+
+.card ul {
+  margin: 18px 0;
+  padding-left: 18px;
+}
+
+.card li {
+  font-size: 14px;
+  margin-bottom: 8px;
+  color: #ddd;
+}
+
+/* BUTTON */
+button {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.4);
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  letter-spacing: 1px;
+  text-shadow: 0 0 6px rgba(255,255,255,0.6);
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background: rgba(255,255,255,0.08);
+  box-shadow:
+    0 0 12px rgba(255,255,255,0.6),
+    0 0 30px rgba(255,255,255,0.3);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1 class="title">VOIDWAREZ</h1>
+  <p class="subtitle">TUTORIAL INTERFACE</p>
+</header>
+
+<main class="container">
+
+  <!-- FAKE LINKS -->
+  <div class="card">
+    <h2>HOW FAKE LINKS WORK</h2>
+    <span class="tag">AWARENESS</span>
+    <ul>
+      <li>What deceptive links are</li>
+      <li>How users get tricked</li>
+      <li>URL manipulation basics</li>
+      <li>How to spot fake links</li>
+    </ul>
+    <button onclick="window.open('https://streamable.com/bazos9','_blank')">
+      WATCH TUTORIAL
+    </button>
+  </div>
+
+  <!-- WEBHOOK -->
+  <div class="card">
+    <h2>HOW WEBHOOKS WORK</h2>
+    <span class="tag">SYSTEMS</span>
+    <ul>
+      <li>What webhooks are</li>
+      <li>Event-based communication</li>
+      <li>Real-world use cases</li>
+      <li>Security considerations</li>
+    </ul>
+    <button onclick="window.open('https://youtu.be/9oClR9rlkIc','_blank')">
+      WATCH TUTORIAL
+    </button>
+  </div>
+
+  <!-- COOKIES -->
+  <div class="card">
+    <h2>HOW COOKIES WORK</h2>
+    <span class="tag">WEB BASICS</span>
+    <ul>
+      <li>What cookies store</li>
+      <li>Sessions & logins</li>
+      <li>User preferences</li>
+      <li>Privacy & safety</li>
+    </ul>
+    <button onclick="window.open('https://streamable.com/fgmhpd','_blank')">
+      WATCH TUTORIAL
+    </button>
+  </div>
+
+  <!-- DUAL WEBHOOK -->
+  <div class="card">
+    <h2>HOW DUAL WEBHOOKS WORK</h2>
+    <span class="tag">ADVANCED</span>
+    <ul>
+      <li>Two webhook connections</li>
+      <li>Parallel data flow</li>
+      <li>Logging & monitoring</li>
+      <li>Security practices</li>
+    </ul>
+    <button onclick="window.open('https://streamable.com/1m8oos','_blank')">
+      WATCH TUTORIAL
+    </button>
+  </div>
+
+</main>
+
+</body>
+</html>
